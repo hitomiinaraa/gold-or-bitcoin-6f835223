@@ -1,3 +1,4 @@
+// Morning patience often turns waiting into quiet preparation.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
